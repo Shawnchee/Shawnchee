@@ -19,6 +19,9 @@ i write sometimes **[here](https://substack.com/@byshawnchee)** · 🌐 more at 
 
 *products & onchain*
 
+- **[Lumen](https://lumen.shawnchee.com)** — turn raw talking-head clips into finished vertical videos with cuts, animated captions, motion, and sound · runs locally with Claude Code or Claude Desktop
+- **[Revive](https://reviveoptions.app)** — crypto options in plain English on Base · pick up, down, or between, with USDC settlement through the Thetanuts OptionBook
+- **[Reverie Markets](https://youtu.be/4wRKKzyC8p4)** — permissionless options vaults on Solana that price options with CoinGecko and supply USDC collateral to Jupiter Lend · built for the Long Tail hackathon
 - **[Aspire](https://github.com/Shawnchee/aspire)** — options RFQ + self-hedging infra for Solana apps & agents · a market-maker pool quotes vanillas, spreads & condors and delta-hedges with SOL-PERP at Phoenix prices · API, SDK & MCP server
 - **[Bide](https://github.com/Shawnchee/Bide)** — name your price, get paid until it fills · Solana limit orders run as rolling option auctions, with collateral earning Jupiter Lend yield and fills checked at expiry via Pyth
 - **[Clashio](https://clashio.xyz)** — options trading as a 1v1 duel on Base · one player signs a Thetanuts order, the other fills it, and the payout settles on-chain at expiry with no custody and no contracts of our own
@@ -32,6 +35,7 @@ i write sometimes **[here](https://substack.com/@byshawnchee)** · 🌐 more at 
 
 *agent skills & dev tools*
 
+- **[Odette SDK & Trading CLI](https://github.com/Thetanuts-Finance/odette-sdk)** — built both packages end to end for Odette on Base · browse live orders, simulate trades, and submit wallet-signed fills from code or the terminal
 - **[caveman-skill](https://github.com/Shawnchee/caveman-skill)** ⭐ 82 — minimal Claude skill for hunting bugs, not vibing
 - **[frontend-god-mode](https://github.com/Shawnchee/frontend-god-mode)** ⭐ 17 — every famous frontend design skill, in one skill
 - **[preflight-skill](https://github.com/Shawnchee/preflight-skill)** ⭐ 9 — production-readiness scanner · 780 checks across 6 deploy types, with file + line precision
